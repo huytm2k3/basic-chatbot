@@ -1,0 +1,206 @@
+2025-09-04 16:37:15.867 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:37:15.868 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:37:16.861 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:37:20.540 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:37:20.540 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:37:23.621 | ERROR    | backend.core.language_model:__init__:43 - Error loading model: Using `low_cpu_mem_usage=True` or a `device_map` requires Accelerate: `pip install accelerate`
+2025-09-04 16:37:23.627 | INFO     | backend.core.intent_classifier:train:35 - Training intent classifier with 40 samples
+2025-09-04 16:37:23.644 | INFO     | backend.core.intent_classifier:save_model:189 - Model saved to models/intent_classifier
+2025-09-04 16:37:23.645 | INFO     | backend.core.intent_classifier:train:70 - Training accuracy: 1.00
+2025-09-04 16:37:23.659 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:37:23.661 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 17 documents
+2025-09-04 16:37:23.661 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:37:26.853 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:37:26.853 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:37:27.747 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:37:31.309 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:37:31.310 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:37:33.914 | ERROR    | backend.core.language_model:__init__:43 - Error loading model: Using `low_cpu_mem_usage=True` or a `device_map` requires Accelerate: `pip install accelerate`
+2025-09-04 16:37:33.932 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:37:33.939 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:37:33.940 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 17 documents
+2025-09-04 16:37:33.940 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:37:47.822 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:37:47.823 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:37:48.638 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:37:50.569 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:37:50.570 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:42:11.113 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:42:11.147 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:42:11.188 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:42:11.204 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 17 documents
+2025-09-04 16:42:11.204 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:42:16.883 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:42:16.884 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:42:18.298 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:42:22.548 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:42:22.550 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:42:36.944 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:42:37.080 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:42:38.268 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:42:38.917 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 17 documents
+2025-09-04 16:42:38.918 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:43:55.149 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:43:55.150 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:43:56.074 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:43:57.947 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:43:57.948 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:44:06.228 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:44:06.242 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:44:06.271 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:44:06.279 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 17 documents
+2025-09-04 16:44:06.280 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:44:10.828 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:44:10.828 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:44:12.480 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:44:16.285 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:44:16.286 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:44:28.091 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:44:28.106 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:44:28.200 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:44:28.210 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 17 documents
+2025-09-04 16:44:28.210 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:44:28.485 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:44:28.485 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:44:28.485 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:44:28.485 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:44:30.036 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:44:30.036 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:44:41.802 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:44:41.802 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:44:41.817 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:44:41.817 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:45:01.888 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:45:01.888 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:45:01.988 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:45:01.988 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:45:02.038 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:45:02.038 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:45:02.058 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 17 documents
+2025-09-04 16:45:02.058 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 17 documents
+2025-09-04 16:45:02.058 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:45:02.058 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:45:22.234 | INFO     | backend.core.rag:load_documents:76 - Loaded document: data/raw/sample_qa.json
+2025-09-04 16:45:22.234 | INFO     | backend.core.rag:load_documents:76 - Loaded document: data/raw/sample_qa.json
+2025-09-04 16:45:22.237 | INFO     | backend.core.rag:load_documents:76 - Loaded document: data/raw/intent_training.json
+2025-09-04 16:45:22.237 | INFO     | backend.core.rag:load_documents:76 - Loaded document: data/raw/intent_training.json
+2025-09-04 16:45:22.238 | INFO     | backend.core.rag:load_documents:76 - Loaded document: data/raw/customer_service_qa.json
+2025-09-04 16:45:22.238 | INFO     | backend.core.rag:load_documents:76 - Loaded document: data/raw/customer_service_qa.json
+2025-09-04 16:45:22.238 | INFO     | backend.core.rag:load_documents:76 - Loaded document: data/raw/products.json
+2025-09-04 16:45:22.238 | INFO     | backend.core.rag:load_documents:76 - Loaded document: data/raw/products.json
+2025-09-04 16:45:22.239 | INFO     | backend.core.rag:process_documents:102 - Creating embeddings for 17 chunks...
+2025-09-04 16:45:22.239 | INFO     | backend.core.rag:process_documents:102 - Creating embeddings for 17 chunks...
+2025-09-04 16:45:23.576 | INFO     | backend.core.rag:process_documents:110 - Indexed 17 chunks successfully
+2025-09-04 16:45:23.576 | INFO     | backend.core.rag:process_documents:110 - Indexed 17 chunks successfully
+2025-09-04 16:45:23.589 | INFO     | backend.core.rag:save:146 - Saved vectorstore to data/vectorstore
+2025-09-04 16:45:23.589 | INFO     | backend.core.rag:save:146 - Saved vectorstore to data/vectorstore
+2025-09-04 16:45:23.590 | INFO     | backend.core.chatbot:index_documents:262 - Indexed 17 documents successfully
+2025-09-04 16:45:23.590 | INFO     | backend.core.chatbot:index_documents:262 - Indexed 17 documents successfully
+2025-09-04 16:45:38.686 | INFO     | backend.core.chatbot:process_message:64 - Intent: greeting, Confidence: 0.28
+2025-09-04 16:45:38.686 | INFO     | backend.core.chatbot:process_message:64 - Intent: greeting, Confidence: 0.28
+2025-09-04 16:47:11.420 | INFO     | backend.core.chatbot:process_message:64 - Intent: purchase, Confidence: 0.13
+2025-09-04 16:47:11.420 | INFO     | backend.core.chatbot:process_message:64 - Intent: purchase, Confidence: 0.13
+2025-09-04 16:48:44.528 | INFO     | backend.core.chatbot:process_message:64 - Intent: price_check, Confidence: 0.12
+2025-09-04 16:48:44.528 | INFO     | backend.core.chatbot:process_message:64 - Intent: price_check, Confidence: 0.12
+2025-09-04 16:49:51.576 | INFO     | backend.core.chatbot:process_message:64 - Intent: product_inquiry, Confidence: 0.12
+2025-09-04 16:49:51.576 | INFO     | backend.core.chatbot:process_message:64 - Intent: product_inquiry, Confidence: 0.12
+2025-09-04 16:50:52.642 | INFO     | backend.core.chatbot:process_message:64 - Intent: shipping, Confidence: 0.13
+2025-09-04 16:50:52.642 | INFO     | backend.core.chatbot:process_message:64 - Intent: shipping, Confidence: 0.13
+2025-09-04 16:51:50.623 | INFO     | backend.core.chatbot:process_message:64 - Intent: thanks, Confidence: 0.12
+2025-09-04 16:51:50.623 | INFO     | backend.core.chatbot:process_message:64 - Intent: thanks, Confidence: 0.12
+2025-09-04 16:54:07.344 | INFO     | backend.core.chatbot:process_message:56 - Using cached response
+2025-09-04 16:54:07.344 | INFO     | backend.core.chatbot:process_message:56 - Using cached response
+2025-09-04 16:54:26.111 | INFO     | backend.core.chatbot:process_message:64 - Intent: shipping, Confidence: 0.13
+2025-09-04 16:54:26.111 | INFO     | backend.core.chatbot:process_message:64 - Intent: shipping, Confidence: 0.13
+2025-09-04 16:54:59.063 | INFO     | backend.core.chatbot:process_message:56 - Using cached response
+2025-09-04 16:54:59.063 | INFO     | backend.core.chatbot:process_message:56 - Using cached response
+2025-09-04 16:55:07.246 | INFO     | backend.core.chatbot:process_message:64 - Intent: shipping, Confidence: 0.13
+2025-09-04 16:55:07.246 | INFO     | backend.core.chatbot:process_message:64 - Intent: shipping, Confidence: 0.13
+2025-09-04 16:57:01.210 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:57:01.210 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:57:01.701 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:57:02.689 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:57:02.689 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:57:10.817 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:57:10.823 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:57:10.832 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:57:10.836 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 34 documents
+2025-09-04 16:57:10.836 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:57:13.951 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:57:13.951 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:57:15.284 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:57:19.950 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:57:19.951 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:57:29.908 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:57:29.928 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:57:29.954 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:57:29.970 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 34 documents
+2025-09-04 16:57:29.971 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:57:30.273 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:57:30.273 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-04 16:57:30.273 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:57:30.273 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-04 16:57:32.169 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:57:32.169 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-04 16:57:38.610 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:57:38.610 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-04 16:57:38.612 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:57:38.612 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-04 16:57:49.003 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:57:49.003 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-04 16:57:49.048 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:57:49.048 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-04 16:57:49.090 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:57:49.090 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-04 16:57:49.111 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 34 documents
+2025-09-04 16:57:49.111 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 34 documents
+2025-09-04 16:57:49.114 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:57:49.114 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-04 16:57:52.941 | INFO     | backend.core.chatbot:process_message:64 - Intent: purchase, Confidence: 0.13
+2025-09-04 16:57:52.941 | INFO     | backend.core.chatbot:process_message:64 - Intent: purchase, Confidence: 0.13
+2025-09-04 16:59:05.974 | INFO     | backend.core.chatbot:process_message:64 - Intent: product_inquiry, Confidence: 0.15
+2025-09-04 16:59:05.974 | INFO     | backend.core.chatbot:process_message:64 - Intent: product_inquiry, Confidence: 0.15
+2025-09-04 17:00:12.756 | INFO     | backend.core.chatbot:process_message:64 - Intent: price_check, Confidence: 0.12
+2025-09-04 17:00:12.756 | INFO     | backend.core.chatbot:process_message:64 - Intent: price_check, Confidence: 0.12
+2025-09-09 13:59:42.361 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-09 13:59:42.361 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-09 13:59:43.372 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-09 13:59:47.028 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-09 13:59:47.029 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-09 13:59:56.763 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-09 13:59:57.237 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-09 13:59:57.876 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-09 13:59:57.892 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 34 documents
+2025-09-09 13:59:57.893 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-09 14:00:03.399 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-09 14:00:03.399 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-09 14:00:04.951 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-09 14:00:08.984 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-09 14:00:08.985 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-09 14:00:18.013 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-09 14:00:18.155 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-09 14:00:18.716 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-09 14:00:18.738 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 34 documents
+2025-09-09 14:00:18.739 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-09 14:00:19.402 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-09 14:00:19.402 | INFO     | backend.core.chatbot:__init__:17 - Initializing Chatbot Engine...
+2025-09-09 14:00:19.406 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-09 14:00:19.406 | INFO     | backend.core.rag:__init__:19 - Loading embedding model: bkai-foundation-models/vietnamese-bi-encoder
+2025-09-09 14:00:21.262 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-09 14:00:21.262 | WARNING  | backend.core.rag:__init__:25 - Failed to load bkai-foundation-models/vietnamese-bi-encoder, using backup model
+2025-09-09 14:00:24.631 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-09 14:00:24.631 | INFO     | backend.core.language_model:__init__:15 - Loading model: VietAI/gpt-neo-1.3B-vietnamese-news
+2025-09-09 14:00:24.632 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-09 14:00:24.632 | INFO     | backend.core.language_model:__init__:19 - Using device: cpu
+2025-09-09 14:00:41.191 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-09 14:00:41.191 | INFO     | backend.core.language_model:__init__:40 - Model loaded successfully
+2025-09-09 14:00:41.227 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-09 14:00:41.227 | INFO     | backend.core.intent_classifier:load_model:203 - Model loaded successfully
+2025-09-09 14:00:41.244 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-09 14:00:41.244 | INFO     | backend.services.cache_service:__init__:25 - Redis cache connected successfully
+2025-09-09 14:00:41.273 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 34 documents
+2025-09-09 14:00:41.273 | INFO     | backend.core.rag:load:164 - Loaded vectorstore with 34 documents
+2025-09-09 14:00:41.273 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-09 14:00:41.273 | INFO     | backend.core.chatbot:__init__:38 - Chatbot Engine initialized successfully
+2025-09-09 14:02:03.061 | INFO     | backend.core.chatbot:process_message:64 - Intent: purchase, Confidence: 0.14
+2025-09-09 14:02:03.061 | INFO     | backend.core.chatbot:process_message:64 - Intent: purchase, Confidence: 0.14

@@ -1,0 +1,25 @@
+# configs/config.yaml
+app:
+  name: "Chatbot Assistant"
+  version: "1.0.0"
+  debug: true
+  
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  
+model:
+  language_model: "VietAI/gpt-neo-1.3B-vietnamese-news"
+  embedding_model: "sentence-transformers/xlm-r-100langs-bert-base-nli-stsb-mean-tokens"
+  max_length: 512
+  temperature: 0.7
+  
+rag:
+  chunk_size: 500
+  chunk_overlap: 50
+  top_k: 5
+  
+cache:
+  ttl: 3600
+  max_size: 1000

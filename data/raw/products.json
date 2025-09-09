@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SP001",
+    "name": "iPhone 15 Pro Max",
+    "category": "Điện thoại",
+    "price": 34990000,
+    "description": "iPhone 15 Pro Max 256GB chính hãng Apple Việt Nam",
+    "in_stock": true
+  },
+  {
+    "id": "SP002",
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "Điện thoại",
+    "price": 33990000,
+    "description": "Samsung Galaxy S24 Ultra 512GB, S-Pen, AI tích hợp",
+    "in_stock": true
+  },
+  {
+    "id": "SP003",
+    "name": "Laptop Dell XPS 13",
+    "category": "Laptop",
+    "price": 42990000,
+    "description": "Dell XPS 13 Core i7, 16GB RAM, 512GB SSD, màn hình 4K",
+    "in_stock": false
+  }
+]

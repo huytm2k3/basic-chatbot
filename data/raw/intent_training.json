@@ -1,0 +1,50 @@
+[
+  {
+    "text": "tôi muốn mua hàng",
+    "intent": "purchase"
+  },
+  {
+    "text": "đặt hàng như thế nào",
+    "intent": "purchase"
+  },
+  {
+    "text": "giá của sản phẩm này",
+    "intent": "price_check"
+  },
+  {
+    "text": "bao nhiêu tiền",
+    "intent": "price_check"
+  },
+  {
+    "text": "kiểm tra đơn hàng",
+    "intent": "order_tracking"
+  },
+  {
+    "text": "đơn hàng của tôi ở đâu",
+    "intent": "order_tracking"
+  },
+  {
+    "text": "tôi muốn đổi trả",
+    "intent": "return"
+  },
+  {
+    "text": "sản phẩm bị lỗi",
+    "intent": "complaint"
+  },
+  {
+    "text": "không hài lòng",
+    "intent": "complaint"
+  },
+  {
+    "text": "cảm ơn",
+    "intent": "thanks"
+  },
+  {
+    "text": "xin chào",
+    "intent": "greeting"
+  },
+  {
+    "text": "tạm biệt",
+    "intent": "goodbye"
+  }
+]

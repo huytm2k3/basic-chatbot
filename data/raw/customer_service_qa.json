@@ -1,0 +1,72 @@
+[
+  {
+    "category": "general",
+    "question": "Cửa hàng mở cửa lúc mấy giờ?",
+    "answer": "Cửa hàng chúng tôi mở cửa từ 8:00 sáng đến 9:00 tối hàng ngày, kể cả thứ 7 và Chủ nhật."
+  },
+  {
+    "category": "general",
+    "question": "Địa chỉ cửa hàng ở đâu?",
+    "answer": "Chúng tôi có 3 chi nhánh: 123 Nguyễn Huệ Q1, 456 Lý Tự Trọng Q3, và 789 Cách Mạng Tháng 8 Q10."
+  },
+  {
+    "category": "product",
+    "question": "Có những sản phẩm gì?",
+    "answer": "Chúng tôi cung cấp đa dạng các sản phẩm điện tử, thời trang, gia dụng và mỹ phẩm chính hãng."
+  },
+  {
+    "category": "product",
+    "question": "Hàng có bảo hành không?",
+    "answer": "Tất cả sản phẩm điện tử có bảo hành chính hãng từ 12-24 tháng. Sản phẩm khác bảo hành theo quy định nhà sản xuất."
+  },
+  {
+    "category": "order",
+    "question": "Làm sao để đặt hàng?",
+    "answer": "Quý khách có thể đặt hàng qua website, app mobile, hotline 1900-xxxx hoặc trực tiếp tại cửa hàng."
+  },
+  {
+    "category": "order",
+    "question": "Đặt hàng online có an toàn không?",
+    "answer": "Website của chúng tôi được mã hóa SSL, thanh toán qua cổng bảo mật. Cam kết bảo mật thông tin khách hàng 100%."
+  },
+  {
+    "category": "shipping",
+    "question": "Phí giao hàng bao nhiêu?",
+    "answer": "Miễn phí giao hàng cho đơn từ 500k trong nội thành. Ngoại thành và tỉnh phí từ 30-50k tùy khu vực."
+  },
+  {
+    "category": "shipping",
+    "question": "Giao hàng mất bao lâu?",
+    "answer": "Nội thành: 1-2 ngày. Ngoại thành: 2-3 ngày. Tỉnh khác: 3-5 ngày làm việc."
+  },
+  {
+    "category": "payment",
+    "question": "Có những hình thức thanh toán nào?",
+    "answer": "Chấp nhận tiền mặt, chuyển khoản, thẻ ATM, Visa/Master, ví điện tử (Momo, ZaloPay, VNPay)."
+  },
+  {
+    "category": "payment",
+    "question": "Có thể trả góp không?",
+    "answer": "Có, hỗ trợ trả góp 0% lãi suất qua thẻ tín dụng cho đơn hàng từ 3 triệu đồng."
+  },
+  {
+    "category": "return",
+    "question": "Chính sách đổi trả như thế nào?",
+    "answer": "Đổi trả trong 7 ngày với sản phẩm lỗi. 30 ngày với sản phẩm còn nguyên seal. Hoàn tiền 100% nếu sản phẩm lỗi do nhà sản xuất."
+  },
+  {
+    "category": "return",
+    "question": "Làm sao để đổi trả hàng?",
+    "answer": "Mang sản phẩm và hóa đơn đến cửa hàng hoặc gọi hotline để được hướng dẫn đổi trả tại nhà."
+  },
+  {
+    "category": "promotion",
+    "question": "Có chương trình khuyến mãi nào không?",
+    "answer": "Luôn có khuyến mãi cuối tuần giảm 10-50%. Theo dõi fanpage để cập nhật Flash Sale hàng ngày."
+  },
+  {
+    "category": "promotion",
+    "question": "Có chương trình tích điểm không?",
+    "answer": "Có, tích 1 điểm cho mỗi 100k mua hàng. Đổi điểm lấy voucher giảm giá đến 500k."
+  }
+]
